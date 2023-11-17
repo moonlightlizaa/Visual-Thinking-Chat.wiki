@@ -8,6 +8,9 @@ Hier kan je mijn ontwerp process voor de chat bekijken!
 
 
 ***
+## Schetsen
+
+Als eerst heb ik een simpele schets gemaakt van mijn
 
 
 ## Figma Ontwerp
