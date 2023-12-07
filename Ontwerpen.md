@@ -10,8 +10,7 @@ Hier kan je mijn ontwerp process voor de chat bekijken!
 ***
 ## Schetsen
 
-Als eerst heb ik een simpele schets gemaakt van mijn
-
+Als eerst heb ik een simpele schets gemaakt van mijn chat en hoe ik ongeveer wil dat het eruit ziet. Om het meer duidelijk te maken heb ik daarna ook nog een Figma ontwerp gemaakt.
 
 ## Figma Ontwerp
 
