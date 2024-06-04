@@ -2,11 +2,6 @@
 
 Hier kan je mijn ontwerp process voor de chat bekijken!
 
-**Inhoud**
-
-
-
-
 ***
 ## Schetsen
 
